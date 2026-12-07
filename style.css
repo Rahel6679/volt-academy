@@ -41,3 +41,5 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:24px 5vw;bord
 .lamp{display:inline-block;width:46px;height:46px;border-radius:50%;background:#333;border:3px solid var(--line);vertical-align:middle;margin-inline-end:10px}
 .lamp.on{background:var(--acc);box-shadow:0 0 24px var(--acc)}
 .score{font-size:1.4rem;font-weight:800}
+.top nav a{white-space:nowrap}
+@media(max-width:480px){.top{gap:10px;padding:12px 4vw}.top nav{gap:12px;font-size:.92rem}.brand{font-size:1.1rem;white-space:nowrap}}
